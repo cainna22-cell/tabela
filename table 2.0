@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <title>Tabela de Alunos</title>
+
+    <style>
+        /* Estilo geral da tabela */
+        table {
+            width: 80%;
+            border-collapse: collapse;
+            margin: 20px auto;
+            font-family: Arial, sans-serif;
+        }
+
+        /* Células do cabeçalho e do corpo */
+        th, td {
+            border: 1px solid #414141;
+            padding: 10px;
+            text-align: center;
+        }
+
+        /* Cabeçalho */
+        th {
+            background-color: #00ac56;
+            color: white;
+        }
+
+        /* Linhas pares */
+        tr:nth-child(even) {
+            background-color: #f2f2f2;
+        }
+
+        /* Efeito ao passar o mouse */
+        tr:hover {
+            background-color: #dfe6e9;
+        }
+
+        /* Título */
+        h1 {
+            text-align: center;
+            font-family: Arial, sans-serif;
+        }
+
+        p {
+            text-align: center;
+            font-family: Arial, sans-serif;
+        }
+    </style>
+</head>
+
+<body>
+    <br>
+    <br>
+
+    <h1>Notas dos Alunos</h1>
+
+    <table>
+
+        <!-- Cabeçalho da tabela -->
+        <thead>
+            <tr>
+                <th>Aluno (a)</th>
+                <th>Turma</th>
+                <th>Disciplina</th>
+                <th>Menção</th>
+            </tr>
+        </thead>
+
+        <!-- Corpo da tabela -->
+        <tbody>
+            <tr>
+                <td>João</td>
+                <td>3º A</td>
+                <td>Programação</td>
+                <td>MB</td>
+            </tr>
+
+            <tr>
+                <td>Maria</td>
+                <td>3º A</td>
+                <td>Programação</td>
+                <td>MB</td>
+            </tr>
+
+            <tr>
+                <td>Pedro</td>
+                <td>3º B</td>
+                <td>Banco de Dados</td>
+                <td>B</td>
+            </tr>
+
+            <tr>
+                <td>Ana</td>
+                <td>3º B</td>
+                <td>Banco de Dados</td>
+                <td>B</td>
+            </tr>
+<tr>
+    <td>Getúlio</td>
+    <td>3º A</td>
+    <td>Interfaces Web I</td>
+    <td>MB</td>
+</tr>
+
+<tr>
+    <td>Márcia</td>
+    <td>3º A</td>
+    <td>Interfaces Web I</td>
+    <td>MB</td>
+</tr>
+
+<tr>
+    <td>Clara</td>
+    <td>3º B</td>
+    <td>Artes Digitais</td>
+    <td>B</td>
+</tr>
+<tr>
+    <td>eduardo</td>
+    <td>3º B</td>
+    <td>Artes Digitais</td>
+    <td>MB</td>
+</tr>
+<tr>
+    <td>Michael jackson</td>
+    <td>3º B</td>
+    <td>Musica e dança</td>
+    <td>MB</td>
+</tr>
+<tr>
+    <td>silvester stalone</td>
+    <td>3º A</td>
+    <td>coreografia e cinema</td>
+    <td>MB</td>
+</tr>
+</tbody>
+</table>
+
+<br>
+
+<p> Cainna mickael 1 info N</p>
+</body>
+</html>
